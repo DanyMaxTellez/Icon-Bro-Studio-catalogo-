@@ -1,0 +1,102 @@
+{
+  "icons": {
+    "com.danymaxapps.aifeed": {
+      "file": "icons\/com.danymaxapps.aifeed.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Ai Feed"
+    },
+    "org.chromium.webapk.aeff625f4408eea33_v2": {
+      "file": "icons\/org.chromium.webapk.aeff625f4408eea33_v2.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Amazon Web"
+    },
+    "org.chromium.webapk.a741c7fde038a1eb7_v2": {
+      "file": "icons\/org.chromium.webapk.a741c7fde038a1eb7_v2.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Android Developers"
+    },
+    "com.rethink.arc": {
+      "file": "icons\/com.rethink.arc.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Arc"
+    },
+    "com.hyundaicanada.bluelink": {
+      "file": "icons\/com.hyundaicanada.bluelink.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Bluelink"
+    },
+    "com.danymax.bromaneger": {
+      "file": "icons\/com.danymax.bromaneger.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Bro Manager"
+    },
+    "org.chromium.webapk.ad3add02e091ae670_v2": {
+      "file": "icons\/org.chromium.webapk.ad3add02e091ae670_v2.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Cursor"
+    },
+    "com.aistudio.privatecamera.v3x9": {
+      "file": "icons\/com.aistudio.privatecamera.v3x9.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Cámara Privada"
+    },
+    "com.danymaxapps.devbro": {
+      "file": "icons\/com.danymaxapps.devbro.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Dev Bro"
+    },
+    "com.ezetop.world": {
+      "file": "icons\/com.ezetop.world.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Ding Recargas"
+    },
+    "com.danymaxapps.esfilebro": {
+      "file": "icons\/com.danymaxapps.esfilebro.png",
+      "ext": "png",
+      "updatedAt": 1797521309046,
+      "label": "ES File Bro"
+    },
+    "com.esfilepro.noads": {
+      "file": "icons\/com.esfilepro.noads.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Es File Pro"
+    },
+    "org.chromium.webapk.a07ed702ab14bb817_v2": {
+      "file": "icons\/org.chromium.webapk.a07ed702ab14bb817_v2.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Firebase"
+    },
+    "org.chromium.webapk.a5b9933fc52c39ae4_v2": {
+      "file": "icons\/org.chromium.webapk.a5b9933fc52c39ae4_v2.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Tester Hub"
+    },
+    "org.chromium.webapk.af1725bb27278a17d_v2": {
+      "file": "icons\/org.chromium.webapk.af1725bb27278a17d_v2.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Vercel"
+    },
+    "com.ycngmn.weblo": {
+      "file": "icons\/com.ycngmn.weblo.svg",
+      "ext": "svg",
+      "updatedAt": 1797521309046,
+      "label": "Weblo"
+    }
+  },
+  "version": 1,
+  "updatedAt": 1797521309046
+}

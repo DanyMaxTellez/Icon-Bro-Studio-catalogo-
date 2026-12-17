@@ -122,8 +122,15 @@
       "label": "A forum for discussing all things MacroDroid",
       "sha256": "fe98ecb10a8c83a0c5ce92890b911c2c8b6abf05672f0dc09006b773fdf75082",
       "host": "macrodroidforum.com"
+    },
+    "luo.speedometergpspro": {
+      "file": "icons\/luo.speedometergpspro.svg",
+      "ext": "svg",
+      "updatedAt": 1797545025694,
+      "label": "Velocímetro GPS Pro",
+      "sha256": "68d8c4f0d2d2b5c4a8c99ac01ead28b8f290a29de991322948fa405d208998a4"
     }
   },
   "version": 1,
-  "updatedAt": 1797537216650
+  "updatedAt": 1797545025694
 }

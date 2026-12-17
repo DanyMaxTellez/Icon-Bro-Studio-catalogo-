@@ -129,8 +129,16 @@
       "updatedAt": 1797545025694,
       "label": "Velocímetro GPS Pro",
       "sha256": "68d8c4f0d2d2b5c4a8c99ac01ead28b8f290a29de991322948fa405d208998a4"
+    },
+    "webapk:virustotal.com": {
+      "file": "icons\/webapk_virustotal.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797545080474,
+      "label": "VirusTotal",
+      "sha256": "1560c1cb621c6c1e87158f59ce97027dd912d74cf3c3e24480f81fd0b2aebfb4",
+      "host": "virustotal.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797545025694
+  "updatedAt": 1797545080474
 }

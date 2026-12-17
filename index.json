@@ -159,8 +159,16 @@
       "updatedAt": 1797545165727,
       "label": "iAdb",
       "sha256": "a998b3e632cb4ca9ac54578b5e287da144d0d403166e47cdc40a6954165cd1c3"
+    },
+    "webapk:gitlab.com": {
+      "file": "icons\/webapk_gitlab.com.png",
+      "ext": "png",
+      "updatedAt": 1797545182484,
+      "label": "GitLab",
+      "sha256": "e66cb07790fda5d3e1065688d94dbd64d7fc15ba6085ca52d636cb1f82d289dc",
+      "host": "gitlab.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797545165727
+  "updatedAt": 1797545182484
 }

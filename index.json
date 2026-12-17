@@ -144,8 +144,16 @@
       "updatedAt": 1797545119360,
       "label": "Muse",
       "sha256": "a043df146502d82f2ce17921f6b7a3dded8edfb69a4a01aaf41af1b26dd31655"
+    },
+    "webapk:mega.nz": {
+      "file": "icons\/webapk_mega.nz.svg",
+      "ext": "svg",
+      "updatedAt": 1797545149892,
+      "label": "MEGA",
+      "sha256": "ab4198181746d90a0934980ff9c0ebdb50a2b35938dc3e9c65d21f4dc614eda6",
+      "host": "mega.nz"
     }
   },
   "version": 1,
-  "updatedAt": 1797545119360
+  "updatedAt": 1797545149892
 }

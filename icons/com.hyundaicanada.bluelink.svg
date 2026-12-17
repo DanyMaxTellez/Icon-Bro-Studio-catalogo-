@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Óvalo del emblema Hyundai -->
+  <ellipse cx="96" cy="96" rx="72" ry="38" />
+  <!-- Trazo diagonal izquierdo (H estilizada) -->
+  <path d="M56 125 L82 67" />
+  <!-- Trazo diagonal derecho (H estilizada) -->
+  <path d="M110 125 L136 67" />
+  <!-- Barra curva central de la H -->
+  <path d="M70 96 C 85 96, 107 96, 122 96" />
+</svg>

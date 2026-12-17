@@ -84,8 +84,9 @@
     "webapk:firebase.google.com": {
       "file": "icons\/webapk_firebase.google.com.svg",
       "ext": "svg",
-      "updatedAt": 1797526098225,
+      "updatedAt": 1797545378650,
       "label": "Firebase",
+      "sha256": "c771e6e0dd6bc619f12437886f854930f0e06a5c923b63cadd89f9a0d87e16fd",
       "host": "firebase.google.com"
     },
     "webapk:tester-hub-web-364ea.web.app": {
@@ -185,5 +186,5 @@
     }
   },
   "version": 1,
-  "updatedAt": 1797545306891
+  "updatedAt": 1797545378650
 }

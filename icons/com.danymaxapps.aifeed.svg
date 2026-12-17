@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Icono superior izquierdo: cuadrado redondeado con punto -->
-  <rect x="24" y="24" width="52" height="52" rx="14"/>
-  <circle cx="50" cy="50" r="6"/>
-  <!-- Icono superior derecho: cuadrado redondeado con reloj -->
-  <rect x="116" y="24" width="52" height="52" rx="14"/>
-  <circle cx="142" cy="50" r="14"/>
-  <path d="M142 42v8h7"/>
-  <!-- Barra inferior con tres puntos -->
-  <rect x="24" y="116" width="144" height="52" rx="16"/>
-  <path d="M56 142h.01M96 142h.01M136 142h.01"/>
-  <!-- Destello central -->
-  <path d="M96 78l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="22" y="22" width="56" height="56" rx="15"/>
+  <circle cx="50" cy="50" r="6" fill="#000000" stroke="none"/>
+  <rect x="114" y="22" width="56" height="56" rx="15"/>
+  <circle cx="142" cy="50" r="13"/>
+  <path d="M142 43v7l5 4"/>
+  <path d="M96 76l4.5 14.5L115 95l-14.5 4.5L96 114l-4.5-14.5L77 95l14.5-4.5z"/>
+  <rect x="22" y="118" width="148" height="52" rx="16"/>
+  <circle cx="56" cy="144" r="4.5" fill="#000000" stroke="none"/>
+  <circle cx="96" cy="144" r="4.5" fill="#000000" stroke="none"/>
+  <circle cx="136" cy="144" r="4.5" fill="#000000" stroke="none"/>
 </svg>

@@ -167,8 +167,16 @@
       "label": "GitLab",
       "sha256": "e66cb07790fda5d3e1065688d94dbd64d7fc15ba6085ca52d636cb1f82d289dc",
       "host": "gitlab.com"
+    },
+    "webapk:gemini.google.com": {
+      "file": "icons\/webapk_gemini.google.com.png",
+      "ext": "png",
+      "updatedAt": 1797545197308,
+      "label": "Google Gemini",
+      "sha256": "2893d36283e13f13dbf9368808e2ae758d40ebc71138a82cf4f4a0951cd8db86",
+      "host": "gemini.google.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797545182484
+  "updatedAt": 1797545197308
 }

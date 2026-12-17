@@ -152,8 +152,15 @@
       "label": "MEGA",
       "sha256": "ab4198181746d90a0934980ff9c0ebdb50a2b35938dc3e9c65d21f4dc614eda6",
       "host": "mega.nz"
+    },
+    "com.iadb.helper": {
+      "file": "icons\/com.iadb.helper.png",
+      "ext": "png",
+      "updatedAt": 1797545165727,
+      "label": "iAdb",
+      "sha256": "a998b3e632cb4ca9ac54578b5e287da144d0d403166e47cdc40a6954165cd1c3"
     }
   },
   "version": 1,
-  "updatedAt": 1797545149892
+  "updatedAt": 1797545165727
 }

@@ -137,8 +137,15 @@
       "label": "VirusTotal",
       "sha256": "1560c1cb621c6c1e87158f59ce97027dd912d74cf3c3e24480f81fd0b2aebfb4",
       "host": "virustotal.com"
+    },
+    "com.facebook.aura": {
+      "file": "icons\/com.facebook.aura.png",
+      "ext": "png",
+      "updatedAt": 1797545119360,
+      "label": "Muse",
+      "sha256": "a043df146502d82f2ce17921f6b7a3dded8edfb69a4a01aaf41af1b26dd31655"
     }
   },
   "version": 1,
-  "updatedAt": 1797545080474
+  "updatedAt": 1797545119360
 }

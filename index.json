@@ -107,8 +107,15 @@
       "ext": "svg",
       "updatedAt": 1797526098225,
       "label": "AntiGem"
+    },
+    "jp.miyavi.androiod.gnws": {
+      "file": "icons\/jp.miyavi.androiod.gnws.svg",
+      "ext": "svg",
+      "updatedAt": 1797535553298,
+      "label": "FrogWeather",
+      "sha256": "35633429e8a87b5529c8f4017bd58ff864bebb47cd81b4f116b99129729496ef"
     }
   },
   "version": 1,
-  "updatedAt": 1797526098225
+  "updatedAt": 1797535553298
 }

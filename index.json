@@ -183,8 +183,15 @@
       "updatedAt": 1797545306891,
       "label": "Instinct",
       "sha256": "9d177423813c448bb2dfe57d6ec1027e160887bea0de9d76370d1ca9390d0c00"
+    },
+    "com.danymaxapps.accionbro": {
+      "file": "icons\/com.danymaxapps.accionbro.svg",
+      "ext": "svg",
+      "updatedAt": 1797642854015,
+      "label": "Acción Bro",
+      "sha256": "bf02d458ef1dfc168e8864c55e2c66bb2ea3f7dabb654bfc472004e383774214"
     }
   },
   "version": 1,
-  "updatedAt": 1797545378650
+  "updatedAt": 1797642854015
 }

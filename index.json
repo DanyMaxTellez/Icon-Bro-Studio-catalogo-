@@ -212,8 +212,15 @@
       "label": "GitHub",
       "sha256": "eede7fc42772cedc3ab38349531523ec18c906e83b10862ebba5194d7d2ed56d",
       "host": "github.com"
+    },
+    "com.llmhub.llmhub": {
+      "file": "icons\/com.llmhub.llmhub.svg",
+      "ext": "svg",
+      "updatedAt": 1797644645305,
+      "label": "LLM Hub",
+      "sha256": "99902b161205deba5fbba73df9b72369a07acea953c4d37d68255b3a8e55b49a"
     }
   },
   "version": 1,
-  "updatedAt": 1797642998198
+  "updatedAt": 1797644645305
 }

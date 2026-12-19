@@ -197,8 +197,15 @@
       "updatedAt": 1797642890843,
       "label": "Arroba",
       "sha256": "5bbafc3820e17d7e9544b913c81e084db712adc10f463658fc564cec566494d2"
+    },
+    "com.arlosoft.macrodroid.connectivityhelper": {
+      "file": "icons\/com.arlosoft.macrodroid.connectivityhelper.svg",
+      "ext": "svg",
+      "updatedAt": 1797642927745,
+      "label": "Asistente de Conexión MD",
+      "sha256": "84a49b4705b320527b0ee4659ec38228ed28e3c20284b0bcd7d2703934fca7f6"
     }
   },
   "version": 1,
-  "updatedAt": 1797642890843
+  "updatedAt": 1797642927745
 }

@@ -204,8 +204,16 @@
       "updatedAt": 1797642927745,
       "label": "Asistente de Conexión MD",
       "sha256": "84a49b4705b320527b0ee4659ec38228ed28e3c20284b0bcd7d2703934fca7f6"
+    },
+    "webapk:github.com": {
+      "file": "icons\/webapk_github.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797642998198,
+      "label": "GitHub",
+      "sha256": "eede7fc42772cedc3ab38349531523ec18c906e83b10862ebba5194d7d2ed56d",
+      "host": "github.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797642927745
+  "updatedAt": 1797642998198
 }

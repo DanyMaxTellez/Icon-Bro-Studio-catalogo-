@@ -247,8 +247,15 @@
       "updatedAt": 1797837270398,
       "label": "Quick Settings",
       "sha256": "44a5c7e40d9770d3bcb47833bde994971742ce791b5bf0ee845993b8caad2745"
+    },
+    "com.ktix007.talk": {
+      "file": "icons\/com.ktix007.talk.png",
+      "ext": "png",
+      "updatedAt": 1797837300912,
+      "label": "Talk FREE",
+      "sha256": "ca6492006103fcc8b08cbce57a3642d976ae4478d98a5094f9a58aed7ee03c76"
     }
   },
   "version": 1,
-  "updatedAt": 1797837270398
+  "updatedAt": 1797837300912
 }

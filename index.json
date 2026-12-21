@@ -219,8 +219,15 @@
       "updatedAt": 1797644645305,
       "label": "LLM Hub",
       "sha256": "99902b161205deba5fbba73df9b72369a07acea953c4d37d68255b3a8e55b49a"
+    },
+    "com.agy": {
+      "file": "icons\/com.agy.png",
+      "ext": "png",
+      "updatedAt": 1797837137107,
+      "label": "Antigravity",
+      "sha256": "07cb472fd77bb08c30f9868e7be5df88aae44012c52ba7f3f1d2af4d7e3db0b9"
     }
   },
   "version": 1,
-  "updatedAt": 1797644645305
+  "updatedAt": 1797837137107
 }

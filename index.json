@@ -261,8 +261,15 @@
       "updatedAt": 1797837327644,
       "label": "Selector de Color",
       "sha256": "03be5f936a8e2b4ddba4ec6b290a24b70b52dd012710b2899db653534b7b3ace"
+    },
+    "com.rbc.mobile.android": {
+      "file": "icons\/com.rbc.mobile.android.png",
+      "ext": "png",
+      "updatedAt": 1797837374540,
+      "label": "RBC Mobile",
+      "sha256": "a1d2efaea1bb40b4dcdf186639a3e2835c97e34dd62257e09feb9c4e26654725"
     }
   },
   "version": 1,
-  "updatedAt": 1797837327644
+  "updatedAt": 1797837374540
 }

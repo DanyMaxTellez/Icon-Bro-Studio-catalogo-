@@ -226,8 +226,15 @@
       "updatedAt": 1797837137107,
       "label": "Antigravity",
       "sha256": "07cb472fd77bb08c30f9868e7be5df88aae44012c52ba7f3f1d2af4d7e3db0b9"
+    },
+    "com.sayampy.deepdenoiser": {
+      "file": "icons\/com.sayampy.deepdenoiser.png",
+      "ext": "png",
+      "updatedAt": 1797837161710,
+      "label": "DeepDenoiser",
+      "sha256": "bbf9a86aaafb5af9b8e62c621749e11a0fd8af92e3cdf65e8ecb41e4e47af0ae"
     }
   },
   "version": 1,
-  "updatedAt": 1797837137107
+  "updatedAt": 1797837161710
 }

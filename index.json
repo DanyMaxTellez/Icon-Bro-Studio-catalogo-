@@ -233,8 +233,15 @@
       "updatedAt": 1797837161710,
       "label": "DeepDenoiser",
       "sha256": "bbf9a86aaafb5af9b8e62c621749e11a0fd8af92e3cdf65e8ecb41e4e47af0ae"
+    },
+    "com.aistudio.lectorpro.kymvtr": {
+      "file": "icons\/com.aistudio.lectorpro.kymvtr.svg",
+      "ext": "svg",
+      "updatedAt": 1797837238141,
+      "label": "Lector Pro",
+      "sha256": "9ae4d6877f14e139c5457fb6fecb2b215d0d87d48b25111d12370033a59a9a61"
     }
   },
   "version": 1,
-  "updatedAt": 1797837161710
+  "updatedAt": 1797837238141
 }

@@ -240,8 +240,15 @@
       "updatedAt": 1797837238141,
       "label": "Lector Pro",
       "sha256": "9ae4d6877f14e139c5457fb6fecb2b215d0d87d48b25111d12370033a59a9a61"
+    },
+    "com.edgepro.controlcenter": {
+      "file": "icons\/com.edgepro.controlcenter.png",
+      "ext": "png",
+      "updatedAt": 1797837270398,
+      "label": "Quick Settings",
+      "sha256": "44a5c7e40d9770d3bcb47833bde994971742ce791b5bf0ee845993b8caad2745"
     }
   },
   "version": 1,
-  "updatedAt": 1797837238141
+  "updatedAt": 1797837270398
 }

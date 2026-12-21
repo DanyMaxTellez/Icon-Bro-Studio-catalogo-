@@ -254,8 +254,15 @@
       "updatedAt": 1797837300912,
       "label": "Talk FREE",
       "sha256": "ca6492006103fcc8b08cbce57a3642d976ae4478d98a5094f9a58aed7ee03c76"
+    },
+    "com.aistudio.colorpicker.qxyz": {
+      "file": "icons\/com.aistudio.colorpicker.qxyz.svg",
+      "ext": "svg",
+      "updatedAt": 1797837327644,
+      "label": "Selector de Color",
+      "sha256": "03be5f936a8e2b4ddba4ec6b290a24b70b52dd012710b2899db653534b7b3ace"
     }
   },
   "version": 1,
-  "updatedAt": 1797837300912
+  "updatedAt": 1797837327644
 }

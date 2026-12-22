@@ -299,8 +299,16 @@
       "label": "Flow Music",
       "sha256": "887b694ec7393f327d1839e78dfe104c4ef3b1d1cd402bedbf63d1dcfa875554",
       "host": "flowmusic.app"
+    },
+    "webapk:labs.google": {
+      "file": "icons\/webapk_labs.google.svg",
+      "ext": "svg",
+      "updatedAt": 1797913310683,
+      "label": "Flow TV",
+      "sha256": "08d01a3a66dc4a4dfef9a88c183e86783188247991594b06a45a8d6a4f995c86",
+      "host": "labs.google"
     }
   },
   "version": 1,
-  "updatedAt": 1797913280829
+  "updatedAt": 1797913310683
 }

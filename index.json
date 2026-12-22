@@ -360,8 +360,16 @@
       "updatedAt": 1797913560542,
       "label": "FreeLLMAPI",
       "sha256": "aadf6c459a1727e0ef788b51a94d987111bef4d0d87115b6ca92c1c68acec962"
+    },
+    "webapk:devin.ai": {
+      "file": "icons\/webapk_devin.ai.png",
+      "ext": "png",
+      "updatedAt": 1797913575710,
+      "label": "JetBrains | Devin",
+      "sha256": "5131f4a5e2ace4e030f4eb148286820149e6faa4fb87dde13551d5dbf2c7b528",
+      "host": "devin.ai"
     }
   },
   "version": 1,
-  "updatedAt": 1797913560542
+  "updatedAt": 1797913575710
 }

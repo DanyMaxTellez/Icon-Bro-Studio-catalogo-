@@ -345,8 +345,16 @@
       "updatedAt": 1797913457943,
       "label": "Porter",
       "sha256": "bc929ff7af2848b27a6543bfb34fd0f9d68590b443fede6020bef1a619fa15d9"
+    },
+    "webapk:sites.google.com": {
+      "file": "icons\/webapk_sites.google.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797913531769,
+      "label": "Google Sites",
+      "sha256": "009b3d1a7c65089562a924f8d4193f579a077a5e42e86e945bbc51d63e60be59",
+      "host": "sites.google.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797913488773
+  "updatedAt": 1797913531769
 }

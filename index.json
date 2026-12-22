@@ -433,8 +433,15 @@
       "label": "Tasks",
       "sha256": "e5db8530856403c7766f5994051e3a52abf8cf123d0024eb4b9270b9a1f53515",
       "host": "tasks.google.com"
+    },
+    "com.samleatherdale.openwith": {
+      "file": "icons\/com.samleatherdale.openwith.svg",
+      "ext": "svg",
+      "updatedAt": 1797915215254,
+      "label": "Open Link With: Redux",
+      "sha256": "a6ccd28e6695fd0338649146802d13b78be091632f5ed49f49c2656b88f179f2"
     }
   },
   "version": 1,
-  "updatedAt": 1797915101091
+  "updatedAt": 1797915215254
 }

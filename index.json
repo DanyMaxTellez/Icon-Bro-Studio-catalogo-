@@ -353,8 +353,15 @@
       "label": "Google Sites",
       "sha256": "009b3d1a7c65089562a924f8d4193f579a077a5e42e86e945bbc51d63e60be59",
       "host": "sites.google.com"
+    },
+    "co.freellmapi.app": {
+      "file": "icons\/co.freellmapi.app.svg",
+      "ext": "svg",
+      "updatedAt": 1797913560542,
+      "label": "FreeLLMAPI",
+      "sha256": "aadf6c459a1727e0ef788b51a94d987111bef4d0d87115b6ca92c1c68acec962"
     }
   },
   "version": 1,
-  "updatedAt": 1797913531769
+  "updatedAt": 1797913560542
 }

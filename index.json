@@ -315,8 +315,16 @@
       "label": "Google Developers",
       "sha256": "8cd5dae0ef7704bd254b53c2f2af10bea2ef599bb47f57cd1617334774b9324e",
       "host": "developers.google.com"
+    },
+    "webapk:notebooklm.google.com": {
+      "file": "icons\/webapk_notebooklm.google.com.png",
+      "ext": "png",
+      "updatedAt": 1797913369363,
+      "label": "NotebookLM",
+      "sha256": "ff20571ad45cd9d8a01b4f20d5b47bd472a48094ccb11121d3f7e889566f71d8",
+      "host": "notebooklm.google.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797913348162
+  "updatedAt": 1797913369363
 }

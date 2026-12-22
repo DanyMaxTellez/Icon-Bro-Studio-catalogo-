@@ -476,8 +476,15 @@
       "updatedAt": 1797915841533,
       "label": "Launcher Bro Cristal",
       "sha256": "d57798986b05e0af2d6315ed86a055db7e4f731dafe71643624948ae3f7fe1be"
+    },
+    "com.lotoquebec.lotteries": {
+      "file": "icons\/com.lotoquebec.lotteries.svg",
+      "ext": "svg",
+      "updatedAt": 1797915894174,
+      "label": "Loto-Québec",
+      "sha256": "866eb2e9452fe2a835f04897bb14e6fec30ba1ab962423c0fa9aa76b0c19a4f9"
     }
   },
   "version": 1,
-  "updatedAt": 1797915841533
+  "updatedAt": 1797915894174
 }

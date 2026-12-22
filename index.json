@@ -375,8 +375,15 @@
       "updatedAt": 1797913587942,
       "label": "Launcher Bro",
       "sha256": "7cbc4ecca6e022d9408c9335e3f0fb70934f1bac0927512c2a58cd9aa533b3e6"
+    },
+    "com.enzo.browser": {
+      "file": "icons\/com.enzo.browser.svg",
+      "ext": "svg",
+      "updatedAt": 1797913652207,
+      "label": "Seekee",
+      "sha256": "4c1be8ec78afd613c17a7aa98e664d4d22adbc4a91ccd18b67aecc20879d907b"
     }
   },
   "version": 1,
-  "updatedAt": 1797913587942
+  "updatedAt": 1797913652207
 }

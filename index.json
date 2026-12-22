@@ -301,14 +301,14 @@
       "host": "flowmusic.app"
     },
     "webapk:labs.google": {
-      "file": "icons\/webapk_labs.google.svg",
-      "ext": "svg",
-      "updatedAt": 1797913310683,
-      "label": "Flow TV",
-      "sha256": "08d01a3a66dc4a4dfef9a88c183e86783188247991594b06a45a8d6a4f995c86",
+      "file": "icons\/webapk_labs.google.png",
+      "ext": "png",
+      "updatedAt": 1797913329740,
+      "label": "FX",
+      "sha256": "ffb00bb37e3bba07e8f9490dd67d2bf20d1c1de265acc5c200d7f90d23f5e9e3",
       "host": "labs.google"
     }
   },
   "version": 1,
-  "updatedAt": 1797913310683
+  "updatedAt": 1797913329740
 }

@@ -368,8 +368,15 @@
       "label": "JetBrains | Devin",
       "sha256": "5131f4a5e2ace4e030f4eb148286820149e6faa4fb87dde13551d5dbf2c7b528",
       "host": "devin.ai"
+    },
+    "com.danymaxapps.launcherbro": {
+      "file": "icons\/com.danymaxapps.launcherbro.png",
+      "ext": "png",
+      "updatedAt": 1797913587942,
+      "label": "Launcher Bro",
+      "sha256": "7cbc4ecca6e022d9408c9335e3f0fb70934f1bac0927512c2a58cd9aa533b3e6"
     }
   },
   "version": 1,
-  "updatedAt": 1797913575710
+  "updatedAt": 1797913587942
 }

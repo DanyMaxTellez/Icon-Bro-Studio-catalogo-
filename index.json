@@ -447,8 +447,16 @@
       "updatedAt": 1797915254892,
       "label": "Save to…",
       "sha256": "f8efcc9a0c20142627df432fcfbe6667341b598dbd86caccda9214c0c5e76193"
+    },
+    "webapk:cerebralvalley.ai": {
+      "file": "icons\/webapk_cerebralvalley.ai.png",
+      "ext": "png",
+      "updatedAt": 1797915271688,
+      "label": "Cerebral Valley",
+      "sha256": "3f27d5a9b6c3e99f144d76f33d615edbda216949e5216636c169c4e8eef36335",
+      "host": "cerebralvalley.ai"
     }
   },
   "version": 1,
-  "updatedAt": 1797915254892
+  "updatedAt": 1797915271688
 }

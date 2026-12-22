@@ -425,8 +425,16 @@
       "updatedAt": 1797915005532,
       "label": "WA Dialer",
       "sha256": "cf3d3193edfb01789155e07587a15e6861c03df478468b0598fc9a1878c13cfa"
+    },
+    "webapk:tasks.google.com": {
+      "file": "icons\/webapk_tasks.google.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797915101091,
+      "label": "Tasks",
+      "sha256": "e5db8530856403c7766f5994051e3a52abf8cf123d0024eb4b9270b9a1f53515",
+      "host": "tasks.google.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797915005532
+  "updatedAt": 1797915101091
 }

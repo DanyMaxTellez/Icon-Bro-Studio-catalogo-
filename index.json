@@ -268,8 +268,15 @@
       "updatedAt": 1797837374540,
       "label": "RBC Mobile",
       "sha256": "a1d2efaea1bb40b4dcdf186639a3e2835c97e34dd62257e09feb9c4e26654725"
+    },
+    "ai.openclaw.app": {
+      "file": "icons\/ai.openclaw.app.svg",
+      "ext": "svg",
+      "updatedAt": 1797902834680,
+      "label": "OpenClaw Node",
+      "sha256": "e1e8d594cb87c5d4821a6ddb7bb64fc3d9aaef597dc97ecc62bac0384b4812ff"
     }
   },
   "version": 1,
-  "updatedAt": 1797837374540
+  "updatedAt": 1797902834680
 }

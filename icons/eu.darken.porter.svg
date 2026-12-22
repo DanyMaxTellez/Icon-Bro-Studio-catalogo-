@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" fill="none">
+  <g stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bellhop hat -->
+    <path d="M84 52 L80 34 C80 28 112 28 112 34 L108 52" />
+    
+    <!-- Android head -->
+    <path d="M52 102 C52 70 72 52 96 52 C120 52 140 70 140 102" />
+    
+    <!-- Antennas -->
+    <line x1="68" y1="60" x2="58" y2="44" />
+    <line x1="124" y1="60" x2="134" y2="44" />
+    
+    <!-- Eyes -->
+    <line x1="78" y1="84" x2="78" y2="84.5" />
+    <line x1="114" y1="84" x2="114" y2="84.5" />
+    
+    <!-- Uniform body -->
+    <path d="M52 102 L140 102 L140 132 C140 152 126 164 106 164 L82 164" />
+    
+    <!-- Collar -->
+    <path d="M58 102 C68 116 86 116 96 104 C106 116 124 116 134 102" />
+    
+    <!-- Name badge / pocket line -->
+    <line x1="110" y1="130" x2="124" y2="130" />
+    
+    <!-- Buttons -->
+    <line x1="96" y1="126" x2="96" y2="126.5" />
+    <line x1="96" y1="146" x2="96" y2="146.5" />
+    
+    <!-- Key -->
+    <circle cx="56" cy="144" r="18" />
+    <line x1="46" y1="129" x2="28" y2="104" />
+    <line x1="28" y1="104" x2="40" y2="95" />
+    <line x1="37" y1="116" x2="49" y2="107" />
+  </g>
+</svg>

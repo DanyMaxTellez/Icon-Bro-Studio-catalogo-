@@ -405,14 +405,14 @@
       "sha256": "22dde71f60d08d4757be09176bfc0e8e3b91eed7744a3dd17b2f1c94d3a82e64"
     },
     "webapk:oxalpha.com": {
-      "file": "icons\/webapk_oxalpha.com.png",
-      "ext": "png",
-      "updatedAt": 1797914675284,
+      "file": "icons\/webapk_oxalpha.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797914886773,
       "label": "Ox Alpha",
-      "sha256": "7fd906f3d57dd88c2267d4d95652cd7b3507b63b89b7630235c00dfeeb3a37a3",
+      "sha256": "80a49d49be22c1526aaf579fbd079f765e77801561e946c9b836e7ab24c8bf27",
       "host": "oxalpha.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797914859120
+  "updatedAt": 1797914886773
 }

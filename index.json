@@ -469,8 +469,15 @@
       "updatedAt": 1797915790341,
       "label": "Icono Bro Cristal",
       "sha256": "63e6fd931bb6f29e3790730b6272042f182982621fe94268aecf32e201ccd5e3"
+    },
+    "com.danymaxapps.launcherbro.cristal": {
+      "file": "icons\/com.danymaxapps.launcherbro.cristal.png",
+      "ext": "png",
+      "updatedAt": 1797915841533,
+      "label": "Launcher Bro Cristal",
+      "sha256": "d57798986b05e0af2d6315ed86a055db7e4f731dafe71643624948ae3f7fe1be"
     }
   },
   "version": 1,
-  "updatedAt": 1797915790341
+  "updatedAt": 1797915841533
 }

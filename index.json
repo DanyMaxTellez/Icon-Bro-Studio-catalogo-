@@ -317,11 +317,11 @@
       "host": "developers.google.com"
     },
     "webapk:notebooklm.google.com": {
-      "file": "icons\/webapk_notebooklm.google.com.png",
-      "ext": "png",
-      "updatedAt": 1797913369363,
+      "file": "icons\/webapk_notebooklm.google.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797915539123,
       "label": "NotebookLM",
-      "sha256": "ff20571ad45cd9d8a01b4f20d5b47bd472a48094ccb11121d3f7e889566f71d8",
+      "sha256": "66676031b8f3031e0059180b9612b4ab7f9d60622d03009470527414bac4e656",
       "host": "notebooklm.google.com"
     },
     "webapk:openrouter.ai": {
@@ -465,5 +465,5 @@
     }
   },
   "version": 1,
-  "updatedAt": 1797915292161
+  "updatedAt": 1797915539123
 }

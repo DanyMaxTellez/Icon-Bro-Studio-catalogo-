@@ -275,8 +275,16 @@
       "updatedAt": 1797902834680,
       "label": "OpenClaw Node",
       "sha256": "e1e8d594cb87c5d4821a6ddb7bb64fc3d9aaef597dc97ecc62bac0384b4812ff"
+    },
+    "webapk:stitch.withgoogle.com": {
+      "file": "icons\/webapk_stitch.withgoogle.com.svg",
+      "ext": "svg",
+      "updatedAt": 1797902948143,
+      "label": "Stitch",
+      "sha256": "9eaac17c488344081ad9b0144fb17a599721c4fd3a376153e8e66aee1357af0b",
+      "host": "stitch.withgoogle.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797902834680
+  "updatedAt": 1797902948143
 }

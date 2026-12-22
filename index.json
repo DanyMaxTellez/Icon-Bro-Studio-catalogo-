@@ -382,8 +382,15 @@
       "updatedAt": 1797913652207,
       "label": "Seekee",
       "sha256": "4c1be8ec78afd613c17a7aa98e664d4d22adbc4a91ccd18b67aecc20879d907b"
+    },
+    "com.aistudio.screenflashlight.lpvxrt": {
+      "file": "icons\/com.aistudio.screenflashlight.lpvxrt.svg",
+      "ext": "svg",
+      "updatedAt": 1797914584692,
+      "label": "Linterna Pantalla",
+      "sha256": "df8638dcae9106d24d5cf055d644769880c9ee5cb56134c564d0eadf37aee971"
     }
   },
   "version": 1,
-  "updatedAt": 1797913652207
+  "updatedAt": 1797914584692
 }

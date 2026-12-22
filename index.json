@@ -411,8 +411,15 @@
       "label": "Ox Alpha",
       "sha256": "80a49d49be22c1526aaf579fbd079f765e77801561e946c9b836e7ab24c8bf27",
       "host": "oxalpha.com"
+    },
+    "com.supernova.launcher": {
+      "file": "icons\/com.supernova.launcher.svg",
+      "ext": "svg",
+      "updatedAt": 1797914968976,
+      "label": "Supernova",
+      "sha256": "f7fe69157229b30d5003bd6c0459b09f7f78bc316353aa5b159c0b6cea446dcf"
     }
   },
   "version": 1,
-  "updatedAt": 1797914886773
+  "updatedAt": 1797914968976
 }

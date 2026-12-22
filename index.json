@@ -389,8 +389,15 @@
       "updatedAt": 1797914584692,
       "label": "Linterna Pantalla",
       "sha256": "df8638dcae9106d24d5cf055d644769880c9ee5cb56134c564d0eadf37aee971"
+    },
+    "com.sunlife.ca.mysunlife": {
+      "file": "icons\/com.sunlife.ca.mysunlife.svg",
+      "ext": "svg",
+      "updatedAt": 1797914618331,
+      "label": "my Sunlife",
+      "sha256": "b64c34cef471ad6b65a73be263183f4fc6a15b543392b0dd996c844f0a13064e"
     }
   },
   "version": 1,
-  "updatedAt": 1797914584692
+  "updatedAt": 1797914618331
 }

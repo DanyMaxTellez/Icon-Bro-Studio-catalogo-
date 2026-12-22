@@ -303,9 +303,9 @@
     "webapk:labs.google": {
       "file": "icons\/webapk_labs.google.png",
       "ext": "png",
-      "updatedAt": 1797913329740,
-      "label": "FX",
-      "sha256": "ffb00bb37e3bba07e8f9490dd67d2bf20d1c1de265acc5c200d7f90d23f5e9e3",
+      "updatedAt": 1797913488773,
+      "label": "Playground",
+      "sha256": "3ae1630c35c8087732ebc870590a0adb05f1f4075cb39e6c4d673947f0705dbd",
       "host": "labs.google"
     },
     "webapk:developers.google.com": {
@@ -348,5 +348,5 @@
     }
   },
   "version": 1,
-  "updatedAt": 1797913457943
+  "updatedAt": 1797913488773
 }

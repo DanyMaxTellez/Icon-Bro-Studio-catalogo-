@@ -331,8 +331,15 @@
       "label": "OpenRouter",
       "sha256": "a11198acc434b1aa38dad1b48b5b5ea6f4e910b927add245abfa581de77d5da2",
       "host": "openrouter.ai"
+    },
+    "com.aistudio.touchprotector.cdcaea": {
+      "file": "icons\/com.aistudio.touchprotector.cdcaea.svg",
+      "ext": "svg",
+      "updatedAt": 1797913430654,
+      "label": "Protector Táctil",
+      "sha256": "8e19aa2973895ea93a5b365129e7fae8245148117665dda662a2a8332ce2b1e3"
     }
   },
   "version": 1,
-  "updatedAt": 1797913403949
+  "updatedAt": 1797913430654
 }

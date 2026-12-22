@@ -490,8 +490,15 @@
       "updatedAt": 1797965106499,
       "label": "Antigravity",
       "sha256": "d528a8cd51d24c128910e3f4368b602484aa68a37500ae588532c2d52594f6cc"
+    },
+    "com.danymaxapps.brocastagentes": {
+      "file": "icons\/com.danymaxapps.brocastagentes.svg",
+      "ext": "svg",
+      "updatedAt": 1797971958502,
+      "label": "BroCast Agentes",
+      "sha256": "e9724d1dad7a3f33ddb6e87a9e794162395d8850519b0dbccf3db90fd5502fdb"
     }
   },
   "version": 1,
-  "updatedAt": 1797965106499
+  "updatedAt": 1797971958502
 }

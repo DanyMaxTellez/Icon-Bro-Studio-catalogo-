@@ -396,8 +396,15 @@
       "updatedAt": 1797914618331,
       "label": "my Sunlife",
       "sha256": "b64c34cef471ad6b65a73be263183f4fc6a15b543392b0dd996c844f0a13064e"
+    },
+    "com.teamlabs.playeroff": {
+      "file": "icons\/com.teamlabs.playeroff.png",
+      "ext": "png",
+      "updatedAt": 1797914660835,
+      "label": "PlayerOFF",
+      "sha256": "22dde71f60d08d4757be09176bfc0e8e3b91eed7744a3dd17b2f1c94d3a82e64"
     }
   },
   "version": 1,
-  "updatedAt": 1797914618331
+  "updatedAt": 1797914660835
 }

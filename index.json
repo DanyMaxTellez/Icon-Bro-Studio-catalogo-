@@ -291,8 +291,16 @@
       "label": "Instinct workspace",
       "sha256": "a16294a5fe57f144d80abf7f12aaf9beeacc58ebe74a212f940f9791603ecf65",
       "host": "app.instinct.com"
+    },
+    "webapk:flowmusic.app": {
+      "file": "icons\/webapk_flowmusic.app.svg",
+      "ext": "svg",
+      "updatedAt": 1797913280829,
+      "label": "Flow Music",
+      "sha256": "887b694ec7393f327d1839e78dfe104c4ef3b1d1cd402bedbf63d1dcfa875554",
+      "host": "flowmusic.app"
     }
   },
   "version": 1,
-  "updatedAt": 1797902970155
+  "updatedAt": 1797913280829
 }

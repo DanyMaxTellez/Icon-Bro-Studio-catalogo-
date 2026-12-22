@@ -462,8 +462,15 @@
       "updatedAt": 1797915292161,
       "label": "Hearapy",
       "sha256": "e8493df2623e08c12d24f2a96237daf9f924caa027a70191b24d439914fddc73"
+    },
+    "com.danymaxapps.iconbrocristal": {
+      "file": "icons\/com.danymaxapps.iconbrocristal.svg",
+      "ext": "svg",
+      "updatedAt": 1797915790341,
+      "label": "Icono Bro Cristal",
+      "sha256": "63e6fd931bb6f29e3790730b6272042f182982621fe94268aecf32e201ccd5e3"
     }
   },
   "version": 1,
-  "updatedAt": 1797915539123
+  "updatedAt": 1797915790341
 }

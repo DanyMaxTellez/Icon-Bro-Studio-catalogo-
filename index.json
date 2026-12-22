@@ -323,8 +323,16 @@
       "label": "NotebookLM",
       "sha256": "ff20571ad45cd9d8a01b4f20d5b47bd472a48094ccb11121d3f7e889566f71d8",
       "host": "notebooklm.google.com"
+    },
+    "webapk:openrouter.ai": {
+      "file": "icons\/webapk_openrouter.ai.svg",
+      "ext": "svg",
+      "updatedAt": 1797913403949,
+      "label": "OpenRouter",
+      "sha256": "a11198acc434b1aa38dad1b48b5b5ea6f4e910b927add245abfa581de77d5da2",
+      "host": "openrouter.ai"
     }
   },
   "version": 1,
-  "updatedAt": 1797913369363
+  "updatedAt": 1797913403949
 }

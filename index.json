@@ -307,8 +307,16 @@
       "label": "FX",
       "sha256": "ffb00bb37e3bba07e8f9490dd67d2bf20d1c1de265acc5c200d7f90d23f5e9e3",
       "host": "labs.google"
+    },
+    "webapk:developers.google.com": {
+      "file": "icons\/webapk_developers.google.com.png",
+      "ext": "png",
+      "updatedAt": 1797913348162,
+      "label": "Google Developers",
+      "sha256": "8cd5dae0ef7704bd254b53c2f2af10bea2ef599bb47f57cd1617334774b9324e",
+      "host": "developers.google.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797913329740
+  "updatedAt": 1797913348162
 }

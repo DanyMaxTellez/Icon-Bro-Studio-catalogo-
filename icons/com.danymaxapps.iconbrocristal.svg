@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Paleta de pintor (superior izquierda) -->
+  <path d="M58 24C39.2 24 24 39.2 24 58c0 18.8 15.2 34 34 34 5.5 0 10-4.5 10-10 0-2.5-.9-4.8-2.5-6.5-1.4-1.5-1.5-3.8-.3-5.4C67.4 67.3 70.6 66 74 66h4c7.7 0 14-6.3 14-14 0-15.5-15.2-28-34-28Z"/>
+  <circle cx="44" cy="52" r="2" fill="#000000" stroke="none"/>
+  <circle cx="56" cy="40" r="2" fill="#000000" stroke="none"/>
+  <circle cx="72" cy="44" r="2" fill="#000000" stroke="none"/>
+  
+  <!-- Cuadrado redondeado (superior derecha) -->
+  <rect x="108" y="24" width="60" height="60" rx="18"/>
+  
+  <!-- Cuadrado redondeado (inferior izquierda) -->
+  <rect x="24" y="108" width="60" height="60" rx="18"/>
+  
+  <!-- Cuadrado redondeado (inferior derecha) -->
+  <rect x="108" y="108" width="60" height="60" rx="18"/>
+</svg>

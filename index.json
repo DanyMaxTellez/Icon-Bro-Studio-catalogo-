@@ -283,8 +283,16 @@
       "label": "Stitch",
       "sha256": "9eaac17c488344081ad9b0144fb17a599721c4fd3a376153e8e66aee1357af0b",
       "host": "stitch.withgoogle.com"
+    },
+    "webapk:app.instinct.com": {
+      "file": "icons\/webapk_app.instinct.com.png",
+      "ext": "png",
+      "updatedAt": 1797902970155,
+      "label": "Instinct workspace",
+      "sha256": "a16294a5fe57f144d80abf7f12aaf9beeacc58ebe74a212f940f9791603ecf65",
+      "host": "app.instinct.com"
     }
   },
   "version": 1,
-  "updatedAt": 1797902948143
+  "updatedAt": 1797902970155
 }

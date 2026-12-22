@@ -338,8 +338,15 @@
       "updatedAt": 1797913430654,
       "label": "Protector Táctil",
       "sha256": "8e19aa2973895ea93a5b365129e7fae8245148117665dda662a2a8332ce2b1e3"
+    },
+    "eu.darken.porter": {
+      "file": "icons\/eu.darken.porter.svg",
+      "ext": "svg",
+      "updatedAt": 1797913457943,
+      "label": "Porter",
+      "sha256": "bc929ff7af2848b27a6543bfb34fd0f9d68590b443fede6020bef1a619fa15d9"
     }
   },
   "version": 1,
-  "updatedAt": 1797913430654
+  "updatedAt": 1797913457943
 }

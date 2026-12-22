@@ -393,9 +393,9 @@
     "com.sunlife.ca.mysunlife": {
       "file": "icons\/com.sunlife.ca.mysunlife.svg",
       "ext": "svg",
-      "updatedAt": 1797914618331,
+      "updatedAt": 1797914859120,
       "label": "my Sunlife",
-      "sha256": "b64c34cef471ad6b65a73be263183f4fc6a15b543392b0dd996c844f0a13064e"
+      "sha256": "fca6e2d1cf5174644f3e8f867e7e05ff0488f56957655f050b308ee66e251a5a"
     },
     "com.teamlabs.playeroff": {
       "file": "icons\/com.teamlabs.playeroff.png",
@@ -414,5 +414,5 @@
     }
   },
   "version": 1,
-  "updatedAt": 1797914675284
+  "updatedAt": 1797914859120
 }

@@ -418,8 +418,15 @@
       "updatedAt": 1797914968976,
       "label": "Supernova",
       "sha256": "f7fe69157229b30d5003bd6c0459b09f7f78bc316353aa5b159c0b6cea446dcf"
+    },
+    "com.applaudsoft.wabi.wad": {
+      "file": "icons\/com.applaudsoft.wabi.wad.svg",
+      "ext": "svg",
+      "updatedAt": 1797915005532,
+      "label": "WA Dialer",
+      "sha256": "cf3d3193edfb01789155e07587a15e6861c03df478468b0598fc9a1878c13cfa"
     }
   },
   "version": 1,
-  "updatedAt": 1797914968976
+  "updatedAt": 1797915005532
 }

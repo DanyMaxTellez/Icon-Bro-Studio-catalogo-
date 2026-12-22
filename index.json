@@ -483,8 +483,15 @@
       "updatedAt": 1797915894174,
       "label": "Loto-Québec",
       "sha256": "866eb2e9452fe2a835f04897bb14e6fec30ba1ab962423c0fa9aa76b0c19a4f9"
+    },
+    "com.google.android.apps.antigravity": {
+      "file": "icons\/com.google.android.apps.antigravity.png",
+      "ext": "png",
+      "updatedAt": 1797965106499,
+      "label": "Antigravity",
+      "sha256": "d528a8cd51d24c128910e3f4368b602484aa68a37500ae588532c2d52594f6cc"
     }
   },
   "version": 1,
-  "updatedAt": 1797915894174
+  "updatedAt": 1797965106499
 }

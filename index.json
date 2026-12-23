@@ -526,8 +526,15 @@
       "updatedAt": 1798049623396,
       "label": "Autenticador",
       "sha256": "269ec641bb33b89cccb5bcba7c40d29fb9984d2a0bc95599eb97facb29415f82"
+    },
+    "com.gitflow": {
+      "file": "icons\/com.gitflow.png",
+      "ext": "png",
+      "updatedAt": 1798049695963,
+      "label": "GitFlow",
+      "sha256": "d46c7cdde3140ea012165adb1dc783a8480e39de316e67d0845a08a80aa95a71"
     }
   },
   "version": 1,
-  "updatedAt": 1798049623396
+  "updatedAt": 1798049695963
 }

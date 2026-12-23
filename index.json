@@ -303,9 +303,9 @@
     "webapk:labs.google": {
       "file": "icons\/webapk_labs.google.png",
       "ext": "png",
-      "updatedAt": 1797913488773,
-      "label": "Playground",
-      "sha256": "3ae1630c35c8087732ebc870590a0adb05f1f4075cb39e6c4d673947f0705dbd",
+      "updatedAt": 1797984738597,
+      "label": "FX",
+      "sha256": "ffb00bb37e3bba07e8f9490dd67d2bf20d1c1de265acc5c200d7f90d23f5e9e3",
       "host": "labs.google"
     },
     "webapk:developers.google.com": {
@@ -504,8 +504,23 @@
       "updatedAt": 1797984550798,
       "label": "Naw Bar Bro",
       "sha256": "3b8908e1206efa7476407fc5b1e18f2cc1226b288225ff834cdd91daebf8db37"
+    },
+    "webapk:envios23.com": {
+      "file": "icons\/webapk_envios23.com.png",
+      "ext": "png",
+      "updatedAt": 1797984738597,
+      "label": "Envíos23",
+      "sha256": "13db39fa865593bd481a22bd3279b1e63fc6fb6325294dfdc32c99a88f5173a6",
+      "host": "envios23.com"
+    },
+    "com.danymaxapps.icono.bro": {
+      "file": "icons\/com.danymaxapps.icono.bro.svg",
+      "ext": "svg",
+      "updatedAt": 1797984738597,
+      "label": "Icono Bro",
+      "sha256": "767d997fe29f0666e7e2b2e4e34d3e20bc8888f9f75862f0f4583de7b34dc3bf"
     }
   },
   "version": 1,
-  "updatedAt": 1797984550798
+  "updatedAt": 1797984738597
 }

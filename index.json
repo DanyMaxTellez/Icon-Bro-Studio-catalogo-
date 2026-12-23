@@ -497,8 +497,15 @@
       "updatedAt": 1797971958502,
       "label": "BroCast Agentes",
       "sha256": "e9724d1dad7a3f33ddb6e87a9e794162395d8850519b0dbccf3db90fd5502fdb"
+    },
+    "com.locnall.KimGiSa": {
+      "file": "icons\/com.locnall.KimGiSa.svg",
+      "ext": "svg",
+      "updatedAt": 1797984550798,
+      "label": "Naw Bar Bro",
+      "sha256": "3b8908e1206efa7476407fc5b1e18f2cc1226b288225ff834cdd91daebf8db37"
     }
   },
   "version": 1,
-  "updatedAt": 1797971958502
+  "updatedAt": 1797984550798
 }

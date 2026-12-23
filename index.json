@@ -519,8 +519,15 @@
       "updatedAt": 1797984738597,
       "label": "Icono Bro",
       "sha256": "767d997fe29f0666e7e2b2e4e34d3e20bc8888f9f75862f0f4583de7b34dc3bf"
+    },
+    "com.google.android.apps.authenticator2": {
+      "file": "icons\/com.google.android.apps.authenticator2.png",
+      "ext": "png",
+      "updatedAt": 1798049623396,
+      "label": "Autenticador",
+      "sha256": "269ec641bb33b89cccb5bcba7c40d29fb9984d2a0bc95599eb97facb29415f82"
     }
   },
   "version": 1,
-  "updatedAt": 1797984738597
+  "updatedAt": 1798049623396
 }

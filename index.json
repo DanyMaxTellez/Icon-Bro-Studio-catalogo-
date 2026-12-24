@@ -533,8 +533,15 @@
       "updatedAt": 1798049695963,
       "label": "GitFlow",
       "sha256": "d46c7cdde3140ea012165adb1dc783a8480e39de316e67d0845a08a80aa95a71"
+    },
+    "com.freebuff.app": {
+      "file": "icons\/com.freebuff.app.png",
+      "ext": "png",
+      "updatedAt": 1798086777815,
+      "label": "Freebuff",
+      "sha256": "6994167825c7886aef545425ad2acca70d1ed880c9ffe3e8524b644cc7b1518d"
     }
   },
   "version": 1,
-  "updatedAt": 1798049695963
+  "updatedAt": 1798086777815
 }

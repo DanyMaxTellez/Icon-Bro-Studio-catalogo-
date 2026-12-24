@@ -569,8 +569,15 @@
       "updatedAt": 1798087194800,
       "label": "Teclado Bro",
       "sha256": "ec7d6ed66dd493d35731db29bff46c9dad128f2bbe913d911155101144da6e5a"
+    },
+    "com.danymaxapps.widgetbro": {
+      "file": "icons\/com.danymaxapps.widgetbro.png",
+      "ext": "png",
+      "updatedAt": 1798087213945,
+      "label": "Widget Bro",
+      "sha256": "99ac0d6639ebe8b2add601e7a7f2a1e4487216ecba8fc32b5292e63431d7a515"
     }
   },
   "version": 1,
-  "updatedAt": 1798087194800
+  "updatedAt": 1798087213945
 }

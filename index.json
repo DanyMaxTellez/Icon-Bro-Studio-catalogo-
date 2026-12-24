@@ -540,8 +540,15 @@
       "updatedAt": 1798086777815,
       "label": "Freebuff",
       "sha256": "6994167825c7886aef545425ad2acca70d1ed880c9ffe3e8524b644cc7b1518d"
+    },
+    "com.danymaxapps.pildorabro": {
+      "file": "icons\/com.danymaxapps.pildorabro.png",
+      "ext": "png",
+      "updatedAt": 1798086899376,
+      "label": "Píldora Bro",
+      "sha256": "2b391bfcfb2eacaf87d5265109ff84ec89e02edd13be5a0a9ec0abc8d3539c5a"
     }
   },
   "version": 1,
-  "updatedAt": 1798086777815
+  "updatedAt": 1798086899376
 }

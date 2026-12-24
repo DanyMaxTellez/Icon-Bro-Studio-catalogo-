@@ -19,10 +19,11 @@
       "label": "Bluelink"
     },
     "com.danymax.bromaneger": {
-      "file": "icons\/com.danymax.bromaneger.svg",
-      "ext": "svg",
-      "updatedAt": 1797526098225,
-      "label": "Bro Manager"
+      "file": "icons\/com.danymax.bromaneger.png",
+      "ext": "png",
+      "updatedAt": 1798087074959,
+      "label": "Bro Manager",
+      "sha256": "bc88f01e78820101bb8290086ac803ee04d674f2c0d391950bd9acaac497227a"
     },
     "com.aistudio.privatecamera.v3x9": {
       "file": "icons\/com.aistudio.privatecamera.v3x9.svg",
@@ -557,5 +558,5 @@
     }
   },
   "version": 1,
-  "updatedAt": 1798086947600
+  "updatedAt": 1798087074959
 }

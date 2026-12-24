@@ -562,8 +562,15 @@
       "updatedAt": 1798087114306,
       "label": "Bro Feed",
       "sha256": "b84ed9f75ecb4fbeb9b77daaf9b9f9f5d8586b1e5aba1189d70925c92a80c0fd"
+    },
+    "com.danymaxapps.teclado.bro": {
+      "file": "icons\/com.danymaxapps.teclado.bro.png",
+      "ext": "png",
+      "updatedAt": 1798087194800,
+      "label": "Teclado Bro",
+      "sha256": "ec7d6ed66dd493d35731db29bff46c9dad128f2bbe913d911155101144da6e5a"
     }
   },
   "version": 1,
-  "updatedAt": 1798087114306
+  "updatedAt": 1798087194800
 }

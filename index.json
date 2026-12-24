@@ -583,8 +583,15 @@
       "updatedAt": 1798087284115,
       "label": "Uncensored Local AI",
       "sha256": "f148a959279e90739e245376aec364ba806b69c018d7ac676fe86192d41b1ed8"
+    },
+    "com.watchfacestudio.WFP244_BIG_BOLD": {
+      "file": "icons\/com.watchfacestudio.WFP244_BIG_BOLD.png",
+      "ext": "png",
+      "updatedAt": 1798087364379,
+      "label": "WFP244 Sports",
+      "sha256": "eed527da68122f3ba8eb3fd8ecf62a18c39c1946f5417f31cb1537ac07ec336c"
     }
   },
   "version": 1,
-  "updatedAt": 1798087284115
+  "updatedAt": 1798087364379
 }

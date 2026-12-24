@@ -555,8 +555,15 @@
       "updatedAt": 1798086947600,
       "label": "Icon Bro Studio",
       "sha256": "c3b1e26d4374e00a130c4ebb9b29e7ee2a03ca8b1a2c6da33ae391b73996a1d7"
+    },
+    "com.danymaxapps.navegadorbro": {
+      "file": "icons\/com.danymaxapps.navegadorbro.png",
+      "ext": "png",
+      "updatedAt": 1798087114306,
+      "label": "Bro Feed",
+      "sha256": "b84ed9f75ecb4fbeb9b77daaf9b9f9f5d8586b1e5aba1189d70925c92a80c0fd"
     }
   },
   "version": 1,
-  "updatedAt": 1798087074959
+  "updatedAt": 1798087114306
 }

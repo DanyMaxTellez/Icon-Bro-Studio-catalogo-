@@ -576,8 +576,15 @@
       "updatedAt": 1798087213945,
       "label": "Widget Bro",
       "sha256": "99ac0d6639ebe8b2add601e7a7f2a1e4487216ecba8fc32b5292e63431d7a515"
+    },
+    "com.portableai.portable_ai_flutter": {
+      "file": "icons\/com.portableai.portable_ai_flutter.png",
+      "ext": "png",
+      "updatedAt": 1798087284115,
+      "label": "Uncensored Local AI",
+      "sha256": "f148a959279e90739e245376aec364ba806b69c018d7ac676fe86192d41b1ed8"
     }
   },
   "version": 1,
-  "updatedAt": 1798087213945
+  "updatedAt": 1798087284115
 }

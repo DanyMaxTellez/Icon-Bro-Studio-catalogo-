@@ -547,8 +547,15 @@
       "updatedAt": 1798086899376,
       "label": "Píldora Bro",
       "sha256": "2b391bfcfb2eacaf87d5265109ff84ec89e02edd13be5a0a9ec0abc8d3539c5a"
+    },
+    "com.danymaxapps.iconbrostudio": {
+      "file": "icons\/com.danymaxapps.iconbrostudio.png",
+      "ext": "png",
+      "updatedAt": 1798086947600,
+      "label": "Icon Bro Studio",
+      "sha256": "c3b1e26d4374e00a130c4ebb9b29e7ee2a03ca8b1a2c6da33ae391b73996a1d7"
     }
   },
   "version": 1,
-  "updatedAt": 1798086899376
+  "updatedAt": 1798086947600
 }

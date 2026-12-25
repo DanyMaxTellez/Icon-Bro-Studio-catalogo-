@@ -304,7 +304,7 @@
     "webapk:labs.google": {
       "file": "icons\/webapk_labs.google.png",
       "ext": "png",
-      "updatedAt": 1798235415665,
+      "updatedAt": 1798235428267,
       "label": "FX",
       "sha256": "ffb00bb37e3bba07e8f9490dd67d2bf20d1c1de265acc5c200d7f90d23f5e9e3",
       "host": "labs.google"
@@ -593,5 +593,5 @@
     }
   },
   "version": 1,
-  "updatedAt": 1798235415665
+  "updatedAt": 1798235428267
 }

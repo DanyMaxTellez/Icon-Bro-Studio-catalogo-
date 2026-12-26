@@ -597,8 +597,15 @@
       "updatedAt": 1798314862366,
       "label": "BIT",
       "sha256": "0595f068c35383f27327b9e29bac98915083b33e9df62e8b66a458d2134e376a"
+    },
+    "com.danymax.arroba.ideplus": {
+      "file": "icons\/com.danymax.arroba.ideplus.png",
+      "ext": "png",
+      "updatedAt": 1798315003461,
+      "label": "Arroba IDE",
+      "sha256": "a6f704c1ff2f80cabf6a2823612ac08d6f48ed98bfaf65d75d6ce4bd0535f4e2"
     }
   },
   "version": 1,
-  "updatedAt": 1798314862366
+  "updatedAt": 1798315003461
 }

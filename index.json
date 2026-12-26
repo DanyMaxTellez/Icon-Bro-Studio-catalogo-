@@ -604,8 +604,15 @@
       "updatedAt": 1798315003461,
       "label": "Arroba IDE",
       "sha256": "a6f704c1ff2f80cabf6a2823612ac08d6f48ed98bfaf65d75d6ce4bd0535f4e2"
+    },
+    "com.aistudio.carpetadocklauncher.qgalxm": {
+      "file": "icons\/com.aistudio.carpetadocklauncher.qgalxm.png",
+      "ext": "png",
+      "updatedAt": 1798315744892,
+      "label": "Carpeta Dock Launcher",
+      "sha256": "76c3db738f4d361fa01757c7923cf26d90a0e9ea7caf8949b5e8ea89eed4b98e"
     }
   },
   "version": 1,
-  "updatedAt": 1798315003461
+  "updatedAt": 1798315744892
 }

@@ -590,8 +590,15 @@
       "updatedAt": 1798087364379,
       "label": "WFP244 Sports",
       "sha256": "eed527da68122f3ba8eb3fd8ecf62a18c39c1946f5417f31cb1537ac07ec336c"
+    },
+    "com.bit.agent.es": {
+      "file": "icons\/com.bit.agent.es.png",
+      "ext": "png",
+      "updatedAt": 1798314862366,
+      "label": "BIT",
+      "sha256": "0595f068c35383f27327b9e29bac98915083b33e9df62e8b66a458d2134e376a"
     }
   },
   "version": 1,
-  "updatedAt": 1798236601230
+  "updatedAt": 1798314862366
 }

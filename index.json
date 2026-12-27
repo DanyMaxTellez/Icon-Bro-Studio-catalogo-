@@ -611,8 +611,15 @@
       "updatedAt": 1798315744892,
       "label": "Carpeta Dock Launcher",
       "sha256": "76c3db738f4d361fa01757c7923cf26d90a0e9ea7caf8949b5e8ea89eed4b98e"
+    },
+    "com.danymaxapps.playerbro": {
+      "file": "icons\/com.danymaxapps.playerbro.svg",
+      "ext": "svg",
+      "updatedAt": 1798408879259,
+      "label": "Player Bro",
+      "sha256": "8e761a6d72fbcc891c6a2e3c7cc2e8463c86d67be31636dbf97a83b427ea4b8f"
     }
   },
   "version": 1,
-  "updatedAt": 1798315744892
+  "updatedAt": 1798408879259
 }

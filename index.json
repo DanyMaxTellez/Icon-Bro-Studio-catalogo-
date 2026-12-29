@@ -618,8 +618,15 @@
       "updatedAt": 1798408879259,
       "label": "Player Bro",
       "sha256": "8e761a6d72fbcc891c6a2e3c7cc2e8463c86d67be31636dbf97a83b427ea4b8f"
+    },
+    "com.danymax.arroba": {
+      "file": "icons\/com.danymax.arroba.png",
+      "ext": "png",
+      "updatedAt": 1798575051167,
+      "label": "Arroba",
+      "sha256": "45170cd1ccb68a6fe907a49296d1df53948c54c7117dc3a6a7f0d9ddf4ca3933"
     }
   },
   "version": 1,
-  "updatedAt": 1798408879259
+  "updatedAt": 1798575051167
 }

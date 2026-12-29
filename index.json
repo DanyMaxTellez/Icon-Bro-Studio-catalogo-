@@ -639,8 +639,15 @@
       "updatedAt": 1798575209059,
       "label": "Optimizador Bro",
       "sha256": "5e8127f3739d314717b856a4b7b8b650c006eb91013446aa1b98ab9fc1c30cd0"
+    },
+    "com.watchfacestudio.wfp219_digital_watch_face": {
+      "file": "icons\/com.watchfacestudio.wfp219_digital_watch_face.png",
+      "ext": "png",
+      "updatedAt": 1798575305856,
+      "label": "WFP 219 Digital watch face",
+      "sha256": "c847ebfa5fb306234950b9f9c67217999471f6a47c79ca70dbb64314090a78e5"
     }
   },
   "version": 1,
-  "updatedAt": 1798575209059
+  "updatedAt": 1798575305856
 }

@@ -625,8 +625,15 @@
       "updatedAt": 1798575051167,
       "label": "Arroba",
       "sha256": "45170cd1ccb68a6fe907a49296d1df53948c54c7117dc3a6a7f0d9ddf4ca3933"
+    },
+    "com.ogesture": {
+      "file": "icons\/com.ogesture.png",
+      "ext": "png",
+      "updatedAt": 1798575199407,
+      "label": "Ogesture",
+      "sha256": "5e16a810a9c05a845420d997ea97f34b61fbf84f43ed946c2e5b343c0b0b7481"
     }
   },
   "version": 1,
-  "updatedAt": 1798575051167
+  "updatedAt": 1798575199407
 }

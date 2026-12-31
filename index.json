@@ -9,14 +9,18 @@
     "com.rethink.arc": {
       "file": "icons\/com.rethink.arc.svg",
       "ext": "svg",
-      "updatedAt": 1797526098225,
-      "label": "Arc"
+      "updatedAt": 1798733878899,
+      "label": "Arc",
+      "sha256": "4ce36d3a2dd808001efc243683e5a0aec5a93b89e1b348f79dd3149f613956ee",
+      "liquidMinimalist": true
     },
     "com.hyundaicanada.bluelink": {
       "file": "icons\/com.hyundaicanada.bluelink.svg",
       "ext": "svg",
-      "updatedAt": 1797526098225,
-      "label": "Bluelink"
+      "updatedAt": 1798733878899,
+      "label": "Bluelink",
+      "sha256": "3363f135b7cbdd4846bf570d4d5c4cf496a6081fc0d6bf79852d6b38792cfbb3",
+      "liquidMinimalist": true
     },
     "com.danymax.bromaneger": {
       "file": "icons\/com.danymax.bromaneger.png",
@@ -34,8 +38,10 @@
     "com.danymaxapps.devbro": {
       "file": "icons\/com.danymaxapps.devbro.svg",
       "ext": "svg",
-      "updatedAt": 1797526098225,
-      "label": "Dev Bro"
+      "updatedAt": 1798733878899,
+      "label": "Dev Bro",
+      "sha256": "2a4a52b991b4d8bf83d696be1445d7012644d67c9df7c81bde27c750a2e071b7",
+      "liquidMinimalist": true
     },
     "com.ezetop.world": {
       "file": "icons\/com.ezetop.world.svg",
@@ -64,8 +70,10 @@
     "webapk:amazon.ca": {
       "file": "icons\/webapk_amazon.ca.svg",
       "ext": "svg",
-      "updatedAt": 1797526098225,
+      "updatedAt": 1798733878899,
       "label": "Amazon Web",
+      "sha256": "8a3ae0c39cee472586d43055c9cb19c89d5e5242ed7e01ec619db4184c035e70",
+      "liquidMinimalist": true,
       "host": "amazon.ca"
     },
     "webapk:developer.android.com": {
@@ -100,8 +108,10 @@
     "webapk:vercel.com": {
       "file": "icons\/webapk_vercel.com.svg",
       "ext": "svg",
-      "updatedAt": 1797526098225,
+      "updatedAt": 1798733878899,
       "label": "Vercel",
+      "sha256": "80945735597d4035ecde4ffab950b9999151df04f163d96f794de15e4c545b18",
+      "liquidMinimalist": true,
       "host": "vercel.com"
     },
     "ai.antigem": {
@@ -135,9 +145,10 @@
     "webapk:virustotal.com": {
       "file": "icons\/webapk_virustotal.com.svg",
       "ext": "svg",
-      "updatedAt": 1797545080474,
+      "updatedAt": 1798733878899,
       "label": "VirusTotal",
       "sha256": "1560c1cb621c6c1e87158f59ce97027dd912d74cf3c3e24480f81fd0b2aebfb4",
+      "liquidMinimalist": true,
       "host": "virustotal.com"
     },
     "com.facebook.aura": {
@@ -217,9 +228,10 @@
     "com.llmhub.llmhub": {
       "file": "icons\/com.llmhub.llmhub.svg",
       "ext": "svg",
-      "updatedAt": 1797644645305,
+      "updatedAt": 1798733878899,
       "label": "LLM Hub",
-      "sha256": "99902b161205deba5fbba73df9b72369a07acea953c4d37d68255b3a8e55b49a"
+      "sha256": "99902b161205deba5fbba73df9b72369a07acea953c4d37d68255b3a8e55b49a",
+      "liquidMinimalist": true
     },
     "com.agy": {
       "file": "icons\/com.agy.png",
@@ -259,9 +271,10 @@
     "com.aistudio.colorpicker.qxyz": {
       "file": "icons\/com.aistudio.colorpicker.qxyz.svg",
       "ext": "svg",
-      "updatedAt": 1797837327644,
+      "updatedAt": 1798733878899,
       "label": "Selector de Color",
-      "sha256": "03be5f936a8e2b4ddba4ec6b290a24b70b52dd012710b2899db653534b7b3ace"
+      "sha256": "03be5f936a8e2b4ddba4ec6b290a24b70b52dd012710b2899db653534b7b3ace",
+      "liquidMinimalist": true
     },
     "com.rbc.mobile.android": {
       "file": "icons\/com.rbc.mobile.android.png",
@@ -280,17 +293,19 @@
     "webapk:stitch.withgoogle.com": {
       "file": "icons\/webapk_stitch.withgoogle.com.svg",
       "ext": "svg",
-      "updatedAt": 1797902948143,
+      "updatedAt": 1798733878899,
       "label": "Stitch",
       "sha256": "9eaac17c488344081ad9b0144fb17a599721c4fd3a376153e8e66aee1357af0b",
+      "liquidMinimalist": true,
       "host": "stitch.withgoogle.com"
     },
     "webapk:app.instinct.com": {
       "file": "icons\/webapk_app.instinct.com.png",
       "ext": "png",
-      "updatedAt": 1797902970155,
+      "updatedAt": 1798733878899,
       "label": "Instinct workspace",
       "sha256": "a16294a5fe57f144d80abf7f12aaf9beeacc58ebe74a212f940f9791603ecf65",
+      "liquidMinimalist": true,
       "host": "app.instinct.com"
     },
     "webapk:flowmusic.app": {
@@ -304,7 +319,7 @@
     "webapk:labs.google": {
       "file": "icons\/webapk_labs.google.png",
       "ext": "png",
-      "updatedAt": 1798236601230,
+      "updatedAt": 1798733878899,
       "label": "FX",
       "sha256": "ffb00bb37e3bba07e8f9490dd67d2bf20d1c1de265acc5c200d7f90d23f5e9e3",
       "host": "labs.google"
@@ -423,9 +438,10 @@
     "com.applaudsoft.wabi.wad": {
       "file": "icons\/com.applaudsoft.wabi.wad.svg",
       "ext": "svg",
-      "updatedAt": 1797915005532,
+      "updatedAt": 1798733878899,
       "label": "WA Dialer",
-      "sha256": "cf3d3193edfb01789155e07587a15e6861c03df478468b0598fc9a1878c13cfa"
+      "sha256": "cf3d3193edfb01789155e07587a15e6861c03df478468b0598fc9a1878c13cfa",
+      "liquidMinimalist": true
     },
     "webapk:tasks.google.com": {
       "file": "icons\/webapk_tasks.google.com.svg",
@@ -460,9 +476,10 @@
     "com.samsung.a100hz": {
       "file": "icons\/com.samsung.a100hz.png",
       "ext": "png",
-      "updatedAt": 1797915292161,
+      "updatedAt": 1798733878899,
       "label": "Hearapy",
-      "sha256": "e8493df2623e08c12d24f2a96237daf9f924caa027a70191b24d439914fddc73"
+      "sha256": "e8493df2623e08c12d24f2a96237daf9f924caa027a70191b24d439914fddc73",
+      "liquidMinimalist": true
     },
     "com.danymaxapps.iconbrocristal": {
       "file": "icons\/com.danymaxapps.iconbrocristal.svg",
@@ -587,9 +604,10 @@
     "com.watchfacestudio.WFP244_BIG_BOLD": {
       "file": "icons\/com.watchfacestudio.WFP244_BIG_BOLD.png",
       "ext": "png",
-      "updatedAt": 1798087364379,
+      "updatedAt": 1798733878899,
       "label": "WFP244 Sports",
-      "sha256": "eed527da68122f3ba8eb3fd8ecf62a18c39c1946f5417f31cb1537ac07ec336c"
+      "sha256": "eed527da68122f3ba8eb3fd8ecf62a18c39c1946f5417f31cb1537ac07ec336c",
+      "liquidMinimalist": true
     },
     "com.bit.agent.es": {
       "file": "icons\/com.bit.agent.es.png",
@@ -643,11 +661,28 @@
     "com.watchfacestudio.wfp219_digital_watch_face": {
       "file": "icons\/com.watchfacestudio.wfp219_digital_watch_face.png",
       "ext": "png",
-      "updatedAt": 1798575305856,
+      "updatedAt": 1798733878899,
       "label": "WFP 219 Digital watch face",
-      "sha256": "c847ebfa5fb306234950b9f9c67217999471f6a47c79ca70dbb64314090a78e5"
+      "sha256": "c847ebfa5fb306234950b9f9c67217999471f6a47c79ca70dbb64314090a78e5",
+      "liquidMinimalist": true
+    },
+    "com.nuketeam.nukeplay": {
+      "file": "icons\/com.nuketeam.nukeplay.png",
+      "ext": "png",
+      "updatedAt": 1798733878899,
+      "label": "PLAYHUB+",
+      "sha256": "c6fd3aee7ee0a3d7e2adc6676d614f7433e815c3e92719129c051066c6b0396c",
+      "liquidMinimalist": true
+    },
+    "com.aistudio.shizulink.kqvtmx": {
+      "file": "icons\/com.aistudio.shizulink.kqvtmx.png",
+      "ext": "png",
+      "updatedAt": 1798733878899,
+      "label": "ShizuLink",
+      "sha256": "c0e76b16befcd1301c1f3d0a9e89bf54c5523488e5aee3bb2d117ae49d9b3c7a",
+      "liquidMinimalist": true
     }
   },
   "version": 1,
-  "updatedAt": 1798575305856
+  "updatedAt": 1798733878899
 }
